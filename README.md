@@ -69,9 +69,9 @@ An intelligent book management system that leverages RAG (Retrieval-Augmented Ge
 
 ## Tech Stack
 
-- **Backend**: FastAPI, SQLAlchemy, Llama3, LangChain, FAISS, OpenAI.
+- **Backend**: FastAPI, SQLAlchemy, Llama3, Python.
 - **Frontend**: React, TypeScript, Vite, Tailwind CSS, Zustand.
-- **Database**: PostgreSQL (via asyncpg), Redis (for caching).
+- **Database**: PostgreSQL (via asyncpg).
 
 ## License
 
