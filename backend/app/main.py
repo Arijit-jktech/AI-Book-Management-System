@@ -43,7 +43,7 @@ def create_app() -> FastAPI:
         FastAPI: Configured application instance
     """
     app = FastAPI(
-        title="Book Management System",
+        title="AI Book Management System",
         description="RAG-based book management with Llama3 integration",
         version="1.0.0",
         lifespan=lifespan,
