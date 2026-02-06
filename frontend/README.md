@@ -21,11 +21,6 @@ The frontend of the AI Book Management System is a modern, responsive web applic
 
 ## Getting Started
 
-### Prerequisites
-
-- Node.js 20+
-- npm
-
 ### Installation
 
 1. **Install dependencies**:
